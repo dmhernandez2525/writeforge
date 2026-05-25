@@ -1,0 +1,57 @@
+# Jarvis Resume File
+# Project map + session resume commands.
+# One file per project root. Never in subfolders.
+
+# ============================================================
+# FILE TREE (updated 2026-03-14)
+# ============================================================
+# writeforge/
+# ├── apps/
+# │   ├── enterprise-portal/
+# │   │   └── src/
+# │   └── website/
+# │       ├── public/
+# │       ├── src/
+# │       ├── astro.config.mjs
+# │       ├── package.json
+# │       ├── tailwind.config.mjs
+# │       └── tsconfig.json
+# ├── docker/
+# │   ├── api/
+# │   └── languagetool/
+# ├── docs/
+# │   ├── sdd/ (phase-1 through phase-4)
+# │   ├── CODING_STANDARDS.md
+# │   ├── FEATURE_BACKLOG.md
+# │   ├── INDEX.md
+# │   └── ROADMAP.md
+# ├── packages/
+# │   ├── api/
+# │   ├── core/ (api, grammar, llm, style)
+# │   ├── desktop-linux/
+# │   ├── desktop-mac/
+# │   ├── desktop-windows/
+# │   └── extension/
+# ├── roadmap/
+# ├── scripts/
+# ├── docker-compose.yml
+# ├── package.json
+# ├── pnpm-lock.yaml
+# ├── pnpm-workspace.yaml
+# ├── README.md
+# ├── render.yaml
+# ├── TODO.md
+# └── turbo.json
+
+# ============================================================
+# SESSION HISTORY
+# ============================================================
+
+# --- Session (2026-03-14) ---
+claude --resume bc8ea403-fe7e-4a66-a113-01b089e5a25b
+# Session: Full Ecosystem Deep Audit v2 (not writeforge-specific)
+# Started: 2026-03-14
+# Working directory: ~/
+# What happened: Comprehensive audit of all 46 projects including writeforge.
+#   WriteForge findings: score 42/100, README has wrong content ("Global TODO System"),
+#   zero test files, only 2 source files, skeleton project. No CI workflows.
