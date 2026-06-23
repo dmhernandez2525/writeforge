@@ -23,7 +23,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@mlc-ai/web-llm": "^0.2.0"
+    "@mlc-ai/web-llm": "^0.2.83"
   },
   "devDependencies": {
     "@types/node": "^25.2.0",
